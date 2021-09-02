@@ -3,6 +3,18 @@
 1. Localizar 
 * -Funcao Indisponivel-
 2. Alterar
-* Habilita os campos "Nome" e "Atividade" para alterar o Cargo Selecionado.
+* Habilita os campos "Nome" e "Atividade" para alterar o cargo selecionado.
 3. Incluir
-* Habilita os campos "Nome" e "Atividade" para adicionar novos cargos.
+* Habilita os campos "Nome" e "Atividade" para adicionar um novo cargo.
+4. Anterior
+* Seleciona o cargo anterior
+5. Proximo
+* Seleciona o proximo cargo
+6. Excluir
+* Exclui o cargo selecionado
+7. Listar
+* -Funcao Indisponivel-
+8. Imprimir
+* -Funcao Indisponivel-
+9. Desfazer
+* Sai da funcao atual. Habilitado quando dentro da funcao "Alterar" e "Incluir"
