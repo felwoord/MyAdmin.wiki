@@ -1,6 +1,9 @@
 ![CadastroDeCargos](https://user-images.githubusercontent.com/23349197/131847152-32355937-67f4-4735-92bf-8941595c8f97.jpeg)
 ## A. Nome
 * Nome do cargo
+## B. Atividade
+* Funcoes exercida pelo cargo
+
 ## 1. Localizar 
 * -Funcao Indisponivel-
 ## 2. Alterar
@@ -19,3 +22,5 @@
 * -Funcao Indisponivel-
 ## 9. Desfazer
 * Sai da funcao atual. Habilitado quando dentro da funcao "Alterar" e "Incluir"
+## 10. Sair
+* Fecha a janela atual
