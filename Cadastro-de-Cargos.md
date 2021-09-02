@@ -4,6 +4,8 @@
 ## B. Atividade
 * Funcoes exercida pelo cargo
 
+***
+
 ## 1. Localizar 
 * -Funcao Indisponivel-
 ## 2. Alterar
