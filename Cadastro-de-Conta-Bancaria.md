@@ -22,8 +22,8 @@ marcar check box caso a conta criada seja uma ˜conta ficticia˜ para controle d
 
 
 obs: tela de cadastro de novas contas bancarias (e contas ˜falsas˜ para controle, tipo resgate de ICMS)
-para utilizar a tela de cadastro, eh necessario previamente ter cadastrado um banco (atualmente direto no banco de dados) e o Titular da conta
-obs2: APos o cadastro de uma nova conta bancaria ele ficara listado na janela de Contas Bancarias (Cadastro -> Candastro Empresa/Pessoa (linkar pagina))
+para utilizar a tela de cadastro, eh necessario previamente ter cadastrado um banco (atualmente direto no banco de dados) e o Titular da conta em ˜Cadastro -> Cadastro Empresa/Pessoa˜
+obs2: APos o cadastro de uma nova conta bancaria ele ficara listado na janela de Contas Bancarias (Cadastro -> Cadastro Empresa/Pessoa (linkar pagina))
 
 *botoes:
 Localizar -> busca de conta pelo numero da conta 
