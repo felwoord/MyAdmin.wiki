@@ -1,3 +1,5 @@
+Tela de cadastro de nova pessoa ou empresa
+
 -Codigo
 ID da Empresa/Pessoa. Preenchido automaticamente pelo sistema
 -Razao Social/Nome
