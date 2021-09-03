@@ -1,7 +1,9 @@
 ![CadastroDeCargos](https://user-images.githubusercontent.com/23349197/131847152-32355937-67f4-4735-92bf-8941595c8f97.jpeg)
-## A. Nome
+## A. ID
+* ID do cargo. Preenchido automaticamente pelo sistema
+## B. Nome
 * Nome do cargo
-## B. Atividade
+## C. Atividade
 * Funcoes exercida pelo cargo
 
 ***
