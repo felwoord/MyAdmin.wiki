@@ -38,7 +38,7 @@ sair
 
 "Cadastro -> Cadastro de Funcionarios"
 
-Para cadastrar um novo funcionario por completo, é necessario ter previamente cadastrado o seu respectivo cargo em [Cadastro de Cargos](https://github.com/felwoord/MyAdmin/wiki/Cadastro-de-Cargos) e, caso o funcionario tenha um Setor, é necessario ter previamente cadastrado o mesmo em [Cadastro de Setor](https://github.com/felwoord/MyAdmin/wiki/Cadastro-de-Setor)
+Para cadastrar um novo funcionario por completo, é necessario ter previamente cadastrado o seu respectivo cargo em [Cadastro de Cargos](https://github.com/felwoord/MyAdmin/wiki/Cadastro-de-Cargos), a empresa na qual ele trabalha em  [Cadastro de Empresa e Pessoas](https://github.com/felwoord/MyAdmin/wiki/Cadastro-de-Empresa-Pessoa). e, caso o funcionario tenha um Setor, é necessario ter previamente cadastrado o mesmo em [Cadastro de Setor](https://github.com/felwoord/MyAdmin/wiki/Cadastro-de-Setor)
 
 ***
 <div align="center">
@@ -51,8 +51,24 @@ Para cadastrar um novo funcionario por completo, é necessario ter previamente c
 ## A. ID
 * ID do cargo. Preenchido automaticamente pelo sistema
 ## B. Nome
-* Nome do cargo
-## C. Atividade
+* Nome do Funcionario
+## C. Empresa
+* Funcoes exercida pelo cargo. 
+## D. Matricula
+* Numero da Matricula
+## E. Cargo
+* Cargo do Funcionario. 
+## C. Empresa
+* Funcoes exercida pelo cargo
+## C. Empresa
+* Funcoes exercida pelo cargo
+## C. Empresa
+* Funcoes exercida pelo cargo
+## C. Empresa
+* Funcoes exercida pelo cargo
+## C. Empresa
+* Funcoes exercida pelo cargo
+## C. Empresa
 * Funcoes exercida pelo cargo
 
 ***
