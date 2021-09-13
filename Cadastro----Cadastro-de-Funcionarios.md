@@ -29,7 +29,7 @@ Para cadastrar um novo funcionario por completo, é necessario ter previamente c
 ## I. Setor
 * Selecionar setor para o funcionario caso ele seja exclusivo do setor. [Cadastro -> Cadastro de Setor](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Setor)
 ## J. Valor Hora
-* Custo da hora do funcionario. Esse campo é calculado automaticamente pelo sistema no final do mes a partir dos lancamentos na folha de pagamento [Lancamentos -> Folha de Pagamento -> Funcionario -> Folha de Pagamento](https://github.com/felwoord/MyAdmin/wiki/Lancamento_Folha-de-Pagamento_Funcionario_Folha-de-Pagamento).
+* Custo da hora do funcionario. Esse campo é calculado automaticamente pelo sistema no final do mes a partir dos lancamentos na folha de pagamento. [Lancamentos -> Folha de Pagamento -> Funcionario -> Folha de Pagamento](https://github.com/felwoord/MyAdmin/wiki/Lancamento_Folha-de-Pagamento_Funcionario_Folha-de-Pagamento).
 
 ***
 
