@@ -36,7 +36,9 @@ salvar
 sair
 
 
-Cadastrado de novos Cargos para ser utilizado no [Cadastro de Funcionarios](https://github.com/felwoord/MyAdmin/wiki/Cadastro-de-Funcionarios)
+"Cadastro -> Cadastro de Funcionarios"
+
+Para cadastrar um novo funcionario por completo, é necessario ter previamente cadastrado o seu respectivo cargo em [Cadastro de Cargos](https://github.com/felwoord/MyAdmin/wiki/Cadastro-de-Cargos) e, caso o funcionario tenha um Setor, é necessario ter previamente cadastrado o mesmo em [Cadastro de Setor](https://github.com/felwoord/MyAdmin/wiki/Cadastro-de-Setor)
 
 ***
 <div align="center">
