@@ -1,6 +1,6 @@
 "Cadastro -> Cadastro de Cargos"
 
-Cadastrado de novos Cargos para ser utilizado no [Cadastro de Funcionarios](https://github.com/felwoord/MyAdmin/wiki/Cadastro-de-Funcionarios)
+Cadastrado de novos Cargos para ser utilizado no [Cadastro_Cadastro de Funcionarios](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Funcionarios)
 
 ***
 <div align="center">
