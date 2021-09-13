@@ -1,7 +1,13 @@
+"Cadastro -> Cadastro de Cargos"
+
 Cadastrado de novos Cargos para ser utilizado no [Cadastro de Funcionarios](https://github.com/felwoord/MyAdmin/wiki/Cadastro-de-Funcionarios)
 
 ***
-![CadastroDeCargos](https://user-images.githubusercontent.com/23349197/131847152-32355937-67f4-4735-92bf-8941595c8f97.jpeg)
+<div align="center">
+
+   ![CadastroDeCargos](https://user-images.githubusercontent.com/23349197/131847152-32355937-67f4-4735-92bf-8941595c8f97.jpeg)
+</div>
+
 ***
 
 ## A. ID
