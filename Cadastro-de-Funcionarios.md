@@ -38,7 +38,7 @@ sair
 
 "Cadastro -> Cadastro de Funcionarios"
 
-Para cadastrar um novo funcionario por completo, é necessario ter previamente cadastrado o seu respectivo cargo em [Cadastro de Cargos](https://github.com/felwoord/MyAdmin/wiki/Cadastro-de-Cargos), a empresa na qual ele trabalha em  [Cadastro de Empresa e Pessoas](https://github.com/felwoord/MyAdmin/wiki/Cadastro-de-Empresa-Pessoa). e, caso o funcionario tenha um Setor, é necessario ter previamente cadastrado o mesmo em [Cadastro de Setor](https://github.com/felwoord/MyAdmin/wiki/Cadastro-de-Setor)
+Para cadastrar um novo funcionario por completo, é necessario ter previamente cadastrado o seu respectivo cargo em [Cadastro de Cargos](https://github.com/felwoord/MyAdmin/wiki/Cadastro-de-Cargos), a empresa na qual ele trabalha em  [Cadastro de Empresa e Pessoas](https://github.com/felwoord/MyAdmin/wiki/Cadastro-de-Empresa-Pessoa), e, caso o funcionario tenha um Setor fixo, é necessario ter previamente cadastrado o mesmo em [Cadastro de Setor](https://github.com/felwoord/MyAdmin/wiki/Cadastro-de-Setor)
 
 ***
 <div align="center">
@@ -53,40 +53,38 @@ Para cadastrar um novo funcionario por completo, é necessario ter previamente c
 ## B. Nome
 * Nome do Funcionario
 ## C. Empresa
-* Funcoes exercida pelo cargo. 
+* Funcoes exercida pelo cargo. [Cadastro de Empresa](https://github.com/felwoord/MyAdmin/wiki/Cadastro-de-Empresa)
 ## D. Matricula
 * Numero da Matricula
 ## E. Cargo
-* Cargo do Funcionario. 
-## C. Empresa
-* Funcoes exercida pelo cargo
-## C. Empresa
-* Funcoes exercida pelo cargo
-## C. Empresa
-* Funcoes exercida pelo cargo
-## C. Empresa
-* Funcoes exercida pelo cargo
-## C. Empresa
-* Funcoes exercida pelo cargo
-## C. Empresa
-* Funcoes exercida pelo cargo
+* Cargo do Funcionario. [Cadastro de Cargos](https://github.com/felwoord/MyAdmin/wiki/Cadastro-de-Cargos)
+## F. Ativo 
+* Marcar essa opcao caso o funcionario esteja atualmente em contrato com a empresa
+## G. Socio
+* Marcar esssa opcao caso o funcionario cadastrado seja socio
+## H. Centro
+* -Esse campo nao esta mais sendo utilizado-
+## I. Setor
+* Selecionar setor para o funcionario caso ele seja exclusivo do setor. [Cadastro de Setor](https://github.com/felwoord/MyAdmin/wiki/Cadastro-de-Setor)
+## J. Valor Hora
+* Custo da hora do funcionario. Esse campo é preenchido automaticamente pelo sistema
 
 ***
 
 ## 1. Localizar 
-* -Funcao Indisponivel-
+* Localizar funcionario pelo nome
 ## 2. Alterar
-* Habilita os campos "Nome" e "Atividade" para alterar o cargo selecionado.
+* Habilita os para alterar o funcionario selecionado.
 ## 3. Incluir
-* Habilita os campos "Nome" e "Atividade" para adicionar um novo cargo.
+* Habilita os para adicionar um novo funcionario.
 ## 4. Anterior
-* Seleciona o cargo anterior
+* Seleciona o funcionario anterior
 ## 5. Proximo
-* Seleciona o proximo cargo
+* Seleciona o proximo funcionario
 ## 6. Excluir
-* Exclui o cargo selecionado
+* Exclui o funcionario selecionado
 ## 7. Listar
-* -Funcao Indisponivel-
+* Lista todos os funcionarios cadastrados
 ## 8. Imprimir
 * -Funcao Indisponivel-
 ## 9. Desfazer
