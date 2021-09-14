@@ -1,6 +1,6 @@
-"Cadastro -> Cadastro de Funcionarios"
+"Cadastro -> Cadastro de Funcionários"
 
-Para cadastrar um novo funcionario por completo, é necessario ter previamente cadastrado o seu respectivo cargo em [Cadastro -> Cadastro de Cargos](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Cargos), a empresa na qual ele trabalha em  [Cadastro -> Cadastro de Empresa e Pessoas](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Empresa-Pessoa), e, caso o funcionario tenha um Setor fixo, é necessario ter previamente cadastrado o mesmo em [Cadastro -> Cadastro de Setor](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Setor)
+Para cadastrar um novo funcionário por completo, é necessário ter previamente cadastrado o seu respectivo cargo em [Cadastro -> Cadastro de Cargos](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Cargos), a empresa na qual ele trabalha em  [Cadastro -> Cadastro de Empresas e Pessoas](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Empresas-e-Pessoas), e, caso o funcionário tenha um Setor fixo, é necessário ter previamente cadastrado o mesmo em [Cadastro -> Cadastro de Setor](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Setor)
 
 ***
 <div align="center">
@@ -11,45 +11,45 @@ Para cadastrar um novo funcionario por completo, é necessario ter previamente c
 ***
 
 ## A. ID
-* ID do cargo. Preenchido automaticamente pelo sistema
+* ID do cargo. Preenchido automaticamente pelo sistema.
 ## B. Nome
-* Nome do Funcionario
+* Nome do Funcionário.
 ## C. Empresa
-* Funcoes exercida pelo cargo. [Cadastro -> Cadastro de Empresa](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Empresa)
+* Funções exercida pelo cargo. [Cadastro -> Cadastro de Empresas e Pessoas](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Empresas-e-Pessoas).
 ## D. Matricula
-* Numero da Matricula
+* Numero da Matricula.
 ## E. Cargo
-* Cargo do Funcionario. [Cadastro -> Cadastro de Cargos](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Cargos)
+* Cargo do Funcionário. [Cadastro -> Cadastro de Cargos](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Cargos).
 ## F. Ativo 
-* Marcar essa opcao caso o funcionario esteja atualmente em contrato com a empresa
-## G. Socio
-* Marcar esssa opcao caso o funcionario cadastrado seja socio
+* Marcar essa opção caso o funcionário esteja atualmente em contrato com a empresa.
+## G. Sócio
+* Marcar essa opção caso o funcionário cadastrado seja sócio.
 ## H. Centro
-* -Esse campo nao esta mais sendo utilizado-
+* -Esse campo não esta mais sendo utilizado-
 ## I. Setor
-* Selecionar setor para o funcionario caso ele seja exclusivo do setor. [Cadastro -> Cadastro de Setor](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Setor)
+* Selecionar setor para o funcionário caso ele seja exclusivo do setor. [Cadastro -> Cadastro de Setor](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Setor)
 ## J. Valor Hora
-* Custo da hora do funcionario. Esse campo é calculado automaticamente pelo sistema no final do mes a partir dos lancamentos na folha de pagamento. [Lancamentos -> Folha de Pagamento -> Funcionario -> Folha de Pagamento](https://github.com/felwoord/MyAdmin/wiki/Lancamento_Folha-de-Pagamento_Funcionario_Folha-de-Pagamento).
+* Custo da hora do funcionário. Esse campo é calculado automaticamente pelo sistema no final do mês a partir dos lançamentos na folha de pagamento. [Lançamentos -> Folha de Pagamento -> Funcionário -> Folha de Pagamento](https://github.com/felwoord/MyAdmin/wiki/Lançamento_Folha-de-Pagamento_Funcionario_Folha-de-Pagamento).
 
 ***
 
 ## 1. Localizar 
-* Localizar funcionario pelo nome
+* Localizar funcionário pelo nome
 ## 2. Alterar
-* Habilita os para alterar o funcionario selecionado.
+* Habilita os para alterar o funcionário selecionado.
 ## 3. Incluir
-* Habilita os para adicionar um novo funcionario.
+* Habilita os para adicionar um novo funcionário.
 ## 4. Anterior
-* Seleciona o funcionario anterior
-## 5. Proximo
-* Seleciona o proximo funcionario
+* Seleciona o funcionário anterior
+## 5. Próximo
+* Seleciona o próximo funcionário
 ## 6. Excluir
-* Exclui o funcionario selecionado
+* Exclui o funcionário selecionado
 ## 7. Listar
 * Lista todos os funcionarios cadastrados
 ## 8. Imprimir
-* -Funcao Indisponivel-
+* -Função Indisponível-
 ## 9. Desfazer
-* Sai da funcao atual. Habilitado quando dentro da funcao "Alterar" e "Incluir"
+* Sai da função atual. Habilitado quando dentro da função "Alterar" e "Incluir"
 ## 10. Sair
 * Fecha a janela atual
