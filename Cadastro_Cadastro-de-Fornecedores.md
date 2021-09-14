@@ -27,7 +27,7 @@ Para comprar de um lugar é preciso que o lugar esteja cadastrado como fornecedo
 * Inscrição Estadual do fornecedor.
 ## H. Insc. Municipal
 * Inscrição Municipal do fornecedor.
-## I.ISUF
+## I. ISUF
 * Inscrição na Suframa
 ## J. Endereço
 * Endereço do fornecedor.
