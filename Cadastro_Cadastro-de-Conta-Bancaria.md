@@ -1,39 +1,62 @@
--Codigo
-ID da conta do banco, automaticamente preenchido pelo sistema
--Banco
-Cadastrado diretamente no Banco de Dados
--Agencia 
-Agencia do banco
--N. da conta
--Titular da conta
-Selecionar o titular da conta -> selecionar uma pessoa/empresa cadastrado na Janela "Cadastro > Cadastro de Empresa/Pessoa" (linkar pagina)
--Saldo 
-Quando for incluir uma nova Conta, nesse campo eh colocado o saldo atual da conta
--Saldo Aplicacao 
-Quando for incluir uma nova Conta, nesse campo eh colocado o saldo atual de valores totais em aplicacoes financeiras 
--Data 
-Data no momento do cadastro
--Hora 
-Hora no momento do cadastro
--Desativada 
-check box para dizer se a conta esta atual esta desativada (existe mas nao esta mais sendo usada)
--Credito ICMS
-marcar check box caso a conta criada seja uma ˜conta ficticia˜ para controle do ICMS resgatado
+"Cadastro -> Cadastro de Contas Bancárias"
+
+Tela de cadastro de Contas Bancárias e contas "falsas" para controle de resgate de ICMS.
+Para utilizar a tela de cadastro, é necessário ter cadastrado previamente o banco (o cadastro é feito diretamente no Banco de Dados) e o titular da conta em [Cadastro -> Cadastro de Empresas e Pessoas](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Empresas-e-Pessoas).
+Após o cadastro da nova conta bancária, ela ficará listada na janela de Contas Bancárias da respectiva Pessoa/Empresa em [Cadastro -> Cadastro de Empresas e Pessoas](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Empresas-e-Pessoas).
+
+***
+
+<div align="center">
+
+   ![CadastroDeCargos](https://user-images.githubusercontent.com/23349197/131847152-32355937-67f4-4735-92bf-8941595c8f97.jpeg)
+</div>
+
+***
+
+## A. Código
+* ID da conta. Preenchido automaticamente pelo sistema.
+## B. Banco
+* Nome do banco. A lista de opções de nome é cadastrada diretamente no banco de dados.
+## C. Agência
+* Numero da agência da conta
+## D. N. Conta
+* Número da conta
+## Titular da Conta
+* Nome do titular da conta. É preciso ter previamente cadastrado a pessoa/empresa em [Cadastro -> Cadastro de Empresas e Pessoas](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Empresas-e-Pessoas).
+## F. Saldo
+* Saldo atual disponível na conta.
+## G. Saldo Aplicações
+* Saldo atual de valores totais em aplicações financeiras.
+## H. Data
+* Data no momento do cadastro da conta bancária.
+## I. Hora
+* Hora no momento do cadastro da conta bancária.
+## J. Desativada
+* Marcar a Check Box se a conta esta atualmente desativada (existe mas não esta mais sendo usada).
+## K. Crédito ICMS
+* marcar a Check Box caso a conta criada seja uma "conta fictícia" para controle do ICMS resgatado
 
 
-obs: tela de cadastro de novas contas bancarias (e contas ˜falsas˜ para controle, tipo resgate de ICMS)
-para utilizar a tela de cadastro, eh necessario previamente ter cadastrado um banco (atualmente direto no banco de dados) e o Titular da conta em ˜Cadastro -> Cadastro Empresa/Pessoa˜
-obs2: APos o cadastro de uma nova conta bancaria ele ficara listado na janela de Contas Bancarias (Cadastro -> Cadastro Empresa/Pessoa (linkar pagina))
+***
 
-*botoes:
-Localizar -> busca de conta pelo numero da conta 
-Editar -> Edicao dos dados da conta (utilizar somente em caso de erros durante o cadastro)
-Incluir
-Anterior
-Proximo
-Exlcuir -> Possivelmente nao pode ser usado
-Listar -> Lista todas as contas 
-Imprimir -> nao funciona
-desfazer
-salvar
-sair
+## 1. Localizar 
+* Localiza a conta pelo número da conta.
+## 2. Alterar
+* Habilita os campos para alterar a conta selecionado.
+## 3. Incluir
+* Habilita os campos para adicionar uma nova conta.
+## 4. Anterior
+* Seleciona a conta anterior.
+## 5. Próximo
+* Seleciona a próxima conta.
+## 6. Excluir
+* Exclui a conta selecionada.
+## 7. Listar
+* Lista todas as contas castradas.
+## 8. Imprimir
+* -Função Indisponível-
+## 9. Desfazer
+* Sai da função atual. Habilitado quando dentro da função "Alterar" e "Incluir"
+## 10. Sair
+* Fecha a janela atual
+
