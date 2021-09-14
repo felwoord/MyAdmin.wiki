@@ -1,8 +1,8 @@
 "Cadastro -> Cadastro de Contas Bancárias"
 
-Tela de cadastro de Contas Bancárias e contas "falsas" para controle de resgate de ICMS.
-Para utilizar a tela de cadastro, é necessário ter cadastrado previamente o banco (o cadastro é feito diretamente no Banco de Dados) e o titular da conta em [Cadastro -> Cadastro de Empresas e Pessoas](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Empresas-e-Pessoas).
-Após o cadastro da nova conta bancária, ela ficará listada na janela de Contas Bancárias da respectiva Pessoa/Empresa em [Cadastro -> Cadastro de Empresas e Pessoas](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Empresas-e-Pessoas).
+Tela de cadastro de Contas Bancárias e contas "falsas" para controle de resgate de ICMS. <br>
+Para utilizar a tela de cadastro, é necessário ter cadastrado previamente o banco (o cadastro é feito diretamente no Banco de Dados) e o titular da conta em [Cadastro -> Cadastro de Empresas e Pessoas](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Empresas-e-Pessoas). <br>
+Após o cadastro da nova conta bancária, ela ficará listada na janela de Contas Bancárias da respectiva Pessoa/Empresa em [Cadastro -> Cadastro de Empresas e Pessoas](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Empresas-e-Pessoas).<br>
 
 ***
 
