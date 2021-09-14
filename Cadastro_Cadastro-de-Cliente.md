@@ -17,20 +17,20 @@ Cliente é aquele pra qual a empresa presta serviços.
  # --- Aba Cliente ---
 </div>
 
-## A. Codigo
+## A. Código
 * ID do cliente. Preenchido automaticamente pelo sistema.
-## B. Razao Social
-* Razao Social do cliente.
+## B. Razão Social
+* Razão Social do cliente.
 ## C. Apelido/Nome
 * Nome "informal" do cliente.
 ## D. CNPJ
-* CNPJ do cliente. Caso nao tenha, deixar em branco e preencher o CPF.
+* CNPJ do cliente. Caso não tenha, deixar em branco e preencher o CPF.
 ## E. Insc. Estadual
-* Inscriçao Estadual do cliente.
+* Inscrição Estadual do cliente.
 ## F. Insc. Municipal
-* Inscriçao Municipal do cliente.
+* Inscrição Municipal do cliente.
 ## G. CPF
-* CPF do cliente. Caso nao tenha, deixar em branco e preencher o CNPJ.
+* CPF do cliente. Caso não tenha, deixar em branco e preencher o CNPJ.
 ## H. Endereço
 * Endereço do cliente.
 ## I. Bairro
@@ -45,8 +45,8 @@ Cliente é aquele pra qual a empresa presta serviços.
 * Fax do cliente.
 ## N. E-mail
 * E-mail do cliente.
-## O. Observacao
-* Campo para deixar alguma observacao sobre o cliente.
+## O. Observação
+* Campo para deixar alguma observação sobre o cliente.
 
 ***
 
@@ -58,16 +58,16 @@ Cliente é aquele pra qual a empresa presta serviços.
 * Habilita os campos para adicionar um novo cliente.
 ## 4. Anterior
 * Seleciona o cliente anterior.
-## 5. Proximo
-* Seleciona o proximo cliente.
+## 5. Próximo
+* Seleciona o próximo cliente.
 ## 6. Excluir
 * Exclui o cliente selecionado.
 ## 7. Listar
 * Lista todos o clientes cadastrados.
 ## 8. Imprimir
-* -Funcao Indisponivel-
+* -Função Indisponível-
 ## 9. Desfazer
-* Sai da funcao atual. Habilitado quando dentro da funcao "Alterar" e "Incluir"
+* Sai da função atual. Habilitado quando dentro da função "Alterar" e "Incluir"
 ## 10. Sair
 * Fecha a janela atual
 
@@ -77,18 +77,18 @@ Cliente é aquele pra qual a empresa presta serviços.
  # --- Aba Ordem ---
 </div>
 
--Aba atualmente nao funcional-
+-Aba atualmente não funcional-
 
 <div align="center">
 
  # --- Aba Serviço e Produtos ---
 </div>
 
--Aba atualmente nao funcional-
+-Aba atualmente não funcional-
 
 <div align="center">
 
  # --- Aba Pagamentos ---
 </div>
 
--Aba atualmente nao funcional-
+-Aba atualmente não funcional-
