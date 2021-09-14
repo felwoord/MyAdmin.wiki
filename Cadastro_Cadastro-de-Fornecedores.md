@@ -43,13 +43,15 @@ Para comprar de um lugar é preciso que o lugar esteja cadastrado como fornecedo
 * Unidade Federativa do fornecedor.
 ## P. Município
 * Município do fornecedor.
-## Q. Telefone
+## Q. Cod. IBGE
+* Código IBGE da cidade.
+## R. Telefone
 * Telefone do fornecedor.
-## R. Fax
+## S. Fax
 * Fax do fornecedor.
-## S. E-mail
+## T. E-mail
 * E-mail do fornecedor.
-## T. Observação
+## U. Observação
 * Campo para deixar observações sobre o fornecedor.
 
 ***
