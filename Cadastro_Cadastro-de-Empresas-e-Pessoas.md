@@ -1,91 +1,8 @@
-PAGINA INCOMPLETA (precisa modificar o copy/paste para as infos corretas)
-
-Tela de cadastro de nova pessoa ou empresa
-
--Codigo
-ID da Empresa/Pessoa. Preenchido automaticamente pelo sistema
--Razao Social/Nome
-Nome da Empresa ou Pessoa
--Fantasia
-Nome Fantasia da empresa
--Nick
-Apelido para Pessoa/Empresa. Usado para diferenciar pessoas/empresas como alternativa de usar o Nome/RazaoSocial inteiro
--CRT
-Codigo de Regime Tributario constado no Contrato Social da Empresa
--CNAE Principal
-Código Nacional de Atividade Econômica. Consiste em um código composto por 7 dígitos que vai identificar qual a atividade econômica exercida por um negócio.
--CPF/CNPJ
-CPF da pessoa ou CNPJ da empresa
--Insc. Estadual
-Inscricao Estadual para empresa. Em caso de pessoa fisica, deixar o campo em branco
--Insc Municipal
-Inscricao Municipal para empresa. Em caso de pessoa fisica, deixar o campo em branco
--Endereco
-Endereco da residencia da pessoa ou da empresa
--Numero
-Numero do imovel
--Complemento
-complemento do imovel
--Bairoo
-Bairro do imovel
--CEP
-CEP do imovel
--Municipio 
-Municipio do imovel
--UF
-Unidade Federativa da pessoa ou empresa
--Cod. IBGE
-Codigo do IBGE da cidade
--E-mail
-E-mail de contato da pessoa/empresa
--Telefone
-Telefone de contato da pessoa/empresa
--Emissor (CheckBox)
-Marcar check-box se a empresa/pessoa sendo cadastrada pode emitir NF-e
--Produtor Rural (Check Box)
-Marcar Check-Box se a empresa/pessoa sendo cadastrada for produtor rural
-
---- Controle NF-e ---
--Serie
-Serie da NF-E vigente
--Numero Producao
-Numero da ultima NF-e emitida em ambiente de producao
--Numero Homologacao
-Numero da ultima NF-e emitida em ambiente de homologacao 
-
---- Contas Bancarias ---
--> Lista de contas bancarias associadas que foram cadastradas nessa empresa/pessoa
-
-
-obs: quando o usuario cadastrar uma nova empresa/pessoa ele vai poder selecionar essa empresa/pessoa durante o ˜Cadastro -> Cadastro de Conta Bancaria˜ (linkar pagina)... Apos o cadastro de uma nova conta bancaria, ele ficara listado nessa janela de --Contas Bancarias--
-
-
-Botoes
-Localizar: nao funciona
-editar
-inserir
-anterior
-proximo
-excluir
-listar
-imprimir: nao funciona
-desfazer
-salver
-sair
-
-
-
-
-
-
-
-
-
-
 "Cadastro -> Cadastro de Empresas e Pessoas"
-Tela de cadastro de uma empresa ou pessoa para controle das contas que vao ser lancadas.<br><br>
-Quando o usuario cadastrar uma nova empresa/pessoa ele vai poder selecionar essa empresa/pessoa durante o [Cadastro -> Cadastro de Contas Bancárias](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Contas-Bancárias).<br><br>
-Apos o cadastro de uma nova conta bancaria, ela ficara listado na janela de --Contas Bancarias-- na tela "Cadastro de Empresas e Pessoas"
+Tela de cadastro de uma empresa ou pessoa para controle das contas que vão ser lançadas. <br><br>
+Quando o usuário cadastrar uma nova empresa/pessoa ele vai poder selecionar essa empresa/pessoa durante o [Cadastro -> Cadastro de Contas Bancárias](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Contas-Bancárias). <br><br>
+Após o cadastro da conta bancária, ela ficara listado na janela de --Contas Bancarias-- na tela "Cadastro de Empresas e Pessoas" <br><br>
+Obs: Durante o cadastro, deixar os campos que não tem informação correspondente em branco. (ex: Campo CRT durante o cadastro de uma pessoa).
 
 ***
 <div align="center">
@@ -97,63 +14,70 @@ Apos o cadastro de uma nova conta bancaria, ela ficara listado na janela de --Co
 
 ## A. ID
 * ID da Empresa/Pessoa. Preenchido automaticamente pelo sistema.
-## B. Razão Social
-* Razão Social do fornecedor
-## C. CNPJ
-* CNPJ do fornecedor. Caso não tenha, deixar em branco e preencher CPF.
-## D. CPF
-* CPF do fornecedor. Caso não tenha, deixar em branco e preencher CNPJ.
-## E. Id. Estrangeiro
-* Id da empresa se for uma empresa estrangeira. Caso não tenha, deixar em branco.
-## F. Contribuinte
-* Indicador de Inscrição Estadual do fornecedor. Contribuinte ICMS, Contribuinte Isento ou Não Contribuinte.]
-## G. Insc. Estadual
-* Inscrição Estadual do fornecedor.
-## H. Insc. Municipal
-* Inscrição Municipal do fornecedor.
-## I. ISUF
-* Inscrição na Suframa
+## B. Razão Social / Nome
+* Razão Social da empresa ou nome da pessoa
+## C. Fantasia
+* Nome fantasia da empresa
+## D. Nick
+* Apelido da empresa/pessoa. Usado para diferenciar empresas/pessoas, como alternativa de usar Razão Social/Nome
+## E. CRT
+* Código de Regime Tributário constado no Contrato Social da Empresa
+## F. CNAE
+* Código Nacional de Atividade Econômica. Consiste em um código composto por 7 dígitos que vai identificar qual a atividade econômica exercida por um negócio.
+## G. CPF/CNPJ
+* CPF da pessoa ou CNPJ da empresa
+## H. Insc. Estadual
+* Inscrição Estadual da empresa.
+## I. Insc. Municipal
+* Inscrição Municipal da empresa.
 ## J. Endereço
-* Endereço do fornecedor.
-## K. Complemento
-* Complemento do endereço do fornecedor.
-## L. Número
-* Numero do endereço do fornecedor.
-## M. CEP
-* CEP do fornecedor
-## N. Bairro
-* Bairro do fornecedor
-## O. UF
-* Unidade Federativa do fornecedor.
-## P. Município
-* Município do fornecedor.
+* Endereço da empresa/pessoa.
+## K. Número
+* Numero do endereço da empresa/pessoa.
+## L. Complemento
+* Complemento do endereço da empresa/pessoa.
+## M. Bairro
+* Bairro da empresa/pessoa.
+## N. CEP
+* CEP da empresa/pessoa.
+## O. Município
+* Município da empresa/pessoa.
+## P. UF
+* Unidade Federativa da empresa/pessoa.
 ## Q. Cod. IBGE
 * Código IBGE da cidade.
-## R. Telefone
-* Telefone do fornecedor.
-## S. Fax
-* Fax do fornecedor.
-## T. E-mail
-* E-mail do fornecedor.
-## U. Observação
-* Campo para deixar observações sobre o fornecedor.
+## R. E-mail
+* E-mail da empresa/pessoa.
+## S. Telefone
+* Telefone da empresa/pessoa.
+## T. Emissor (CheckBox)
+* Marcar check-box se a empresa/pessoa sendo cadastrada pode emitir NF-e
+## U. Produtor Rural (Check Box)
+* Marcar Check-Box se a empresa/pessoa sendo cadastrada for produtor rural
+## V. Serie
+* Serie da NF-E vigente
+## W. Número Produção
+* Numero da ultima NF-e emitida em ambiente de produção
+## X. Número Homologação
+* Numero da ultima NF-e emitida em ambiente de homologação 
+
 
 ***
 
 ## 1. Localizar 
-* Localizar fornecedor pela razão social
+* -Função indisponível-
 ## 2. Alterar
-* Habilita os campos para alterar o fornecedor selecionado.
+* Habilita os campos para alterar a empresa/pessoa selecionada.
 ## 3. Incluir
-* Habilita os campos para adicionar um novo fornecedor.
+* Habilita os campos para adicionar uma nova empresa/pessoa.
 ## 4. Anterior
-* Seleciona o fornecedor anterior.
+* Seleciona a empresa/pessoa anterior.
 ## 5. Próximo
-* Seleciona o próximo fornecedor.
+* Seleciona a empresa/pessoa fornecedor.
 ## 6. Excluir
-* Exclui o fornecedor selecionado.
+* Exclui a empresa/pessoa selecionado.
 ## 7. Listar
-* Lista os fornecedores cadastrados.
+* Lista as empresas/pessoas cadastrados.
 ## 8. Imprimir
 * -Função Indisponível-
 ## 9. Desfazer
