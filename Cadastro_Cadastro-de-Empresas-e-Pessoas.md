@@ -1,4 +1,4 @@
-"Cadastro -> Cadastro de Empresas e Pessoas"
+"Cadastro -> Cadastro de Empresas e Pessoas" <br><br>
 Tela de cadastro de uma empresa ou pessoa para controle das contas que vão ser lançadas. <br><br>
 Quando o usuário cadastrar uma nova empresa/pessoa ele vai poder selecionar essa empresa/pessoa durante o [Cadastro -> Cadastro de Contas Bancárias](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Contas-Bancárias). <br><br>
 Após o cadastro da conta bancária, ela ficara listado na janela de --Contas Bancarias-- na tela "Cadastro de Empresas e Pessoas" <br><br>
