@@ -82,10 +82,10 @@ sair
 
 
 
-"Cadastro -> Cadastro de Fornecedores"
-
-Tela de cadastro de fornecedor. <br><br>
-Para comprar de um lugar é preciso que o lugar esteja cadastrado como fornecedor.
+"Cadastro -> Cadastro de Empresas e Pessoas"
+Tela de cadastro de uma empresa ou pessoa para controle das contas que vao ser lancadas.<br><br>
+Quando o usuario cadastrar uma nova empresa/pessoa ele vai poder selecionar essa empresa/pessoa durante o [Cadastro -> Cadastro de Contas Bancárias](https://github.com/felwoord/MyAdmin/wiki/Cadastro_Cadastro-de-Contas-Bancárias).<br><br>
+Apos o cadastro de uma nova conta bancaria, ela ficara listado na janela de --Contas Bancarias-- na tela "Cadastro de Empresas e Pessoas"
 
 ***
 <div align="center">
