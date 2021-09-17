@@ -1,5 +1,6 @@
+Obs: todas as abas exibem informacoes da Propriedade Agricola selecionada na Aba Geral.
 
--- Geral --
+-- Aba Geral --
 
 -Codigo
 id
@@ -40,8 +41,8 @@ Salvar
 Sair
 
 
--- Contratos -- 
-Lista dos contratos de arrendamentos
+-- Aba Contratos -- 
+Lista dos contratos de arrendamentos da area selecionada
 
 Em Vigencia (option group) - contratos em vigencia
 Vencidos (option Group) - contratos vencidos
@@ -101,4 +102,9 @@ Botao Cancela
 Botao Excluir -> Exclui o contrato
 
 
--- Propriedades --
+-- Aba Propriedades --
+Lista da propridades inclusas na propriedade selecionada
+
+
+o que eh um Fundo agricola 
+o que eh uma propriedade.
