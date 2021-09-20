@@ -1,4 +1,4 @@
-Obs: todas as abas exibem informacoes da Propriedade Agricola selecionada na Aba Geral.
+Obs: todas as abas exibem informacoes do Fundo Agricola selecionada na Aba Geral.
 
 -- Aba Geral --
 
@@ -105,6 +105,84 @@ Botao Excluir -> Exclui o contrato
 -- Aba Propriedades --
 Lista da propridades inclusas na propriedade selecionada
 
+Botao Incluir/Editar abre a janela pra adicionar/Editar um CCIR
 
-o que eh um Fundo agricola 
-o que eh uma propriedade.
+ ** Janela de Adicionar/Editar CCIR **
+BR - Codinome do Fundo Agricola
+Contrato - Contrato vinculado ao CCIR
+CCIR - Certificado de Cadastro do Imóvel Rural
+NIRF - Número do Imóvel na Receita Federal
+Area Total (ha) - Area Total da propriedade em hectare
+Area Plantada (ha) - Area utilizada na propriedade em hectare
+% - porcentagem utilizada da area total, preenchido automaticamente pelo sistema
+Latitude - Coordenada Geografica da propriedade
+Longitude - Coordenada Geografica da propriedade
+Propriedade - Nome da propriedade
+Municipio -
+Matriculas -Numero da(s) matricula(s)
+N CAR - Numero do Cadastro de Ambiental Rural
+Contrato esta registrado - Sim (contrato esta registrado), Nao (contrato existe mas nao esta registrado no cartorio), Sem registro (contrato nao foi feito ainda)
+
+  ** Fim janela Adicionar/Editar CCIR **
+
+Botoes Excluir - Exlcui CCIR selecionado
+Botao Sair -
+
+ -- Aba Parcelas -- 
+Lista das parcelas de pagamentos referentes ao(s) contrato(s) do fundo agricola. As parcelas sao geradas a partir dos contratos cadastrados na Aba Contratos 
+
+Botao editar - Abre uma janela para editar a parcela 
+botao excluir - Exclui parcela selecionada
+
+ -- Aba Comentarios --
+Nao esta funcionando 
+
+ -- Aba Foto Satelite --
+Nao esta funcionando
+
+ -- Aba PDF --
+sera removida
+
+ -- Aba Quadra -- 
+Lista das Quadras cadastradas. No inicio de um novo ciclo eh necessario deletar as quadras e re-cadastrar as quadras.
+Ativas/Inativas (Option Group) - mostra as quadras ativas ou inativas
+
+botao incluir/editar - abre janela ˜Incluir/Editar Quadra˜
+
+ ** Janela Incluir/Editar Quadra **
+Area - Codinome do Fundo Agricola (BRXXXX)
+Quadra - codigo da quadra
+Cultura - Cultura que sera plantada na quadra
+Cana Plantada - Tipo de cana a ser plantada (sera mudado para Tipo da Cultura)
+Estagio - Estagio da safra
+Safra - Ano da safra
+Hectares - Area da quadra em hectares
+Setor - Qual o setor que a quadra esta
+Varidade - Variedade da Cultura
+Solo - Tipo do solo 
+Tipo da colheita - Manual ou Mecanizada
+Obs - Campo para observacao sobre a quadra
+Ciclo - Ciclo atual do plantio. Eh preciso ter cadastrado o ciclo previamente na Aba Ciclos. Para realizar edicao nesse campo, eh necessario fazer uma atualizacao manual (direto no banco de dados)
+Ativo (check box) - Se a quadra esta ativa (uma quadra nao esta ativa se ainda nao ocorreu o fechamento nela)
+Safra Inicial - Ano do primeiro corte
+Qtd Anos -  Qtd de anos de corte
+ ** Fim Janela **
+
+ -- Aba Custo-Area --
+Aba aparentemente nao funcional
+
+ -- Aba Custos - Quadra -- 
+Lista dos custos lancados nas quadras do Fundo Agricola
+
+Periodo - Filtro dos custo por periodo
+Total - Valor total dos custos lancados
+
+ -- Aba Ciclo --
+BR - Codinome do Fundo Agricola associado ao Ciclo
+Descricao - Descricao do Ciclo
+Tipo - Cultura plantada
+Data Inicial -
+Data Final -
+Ativo (Check Box) - Mostra/Esconde o Ciclo durante o o campo Ciclo em Cadastro de Quadras na aba Quadras
+Safra Inicial - Ano do primeiro corte
+Qtd Anos -  Qtd de anos de corte
