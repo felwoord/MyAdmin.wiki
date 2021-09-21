@@ -1,4 +1,5 @@
 Tela de cadastro de Plano de Contas. O plano de contas é uma relação de códigos e de classificações usada para registrar as atividades de uma empresa.
+Planos de conta do grupo 2 - Financiamento aparecem como opção em Plano de Contas na tela Cadastro -> Cadastro de Financiamento
 
 id - id do plano de conta, preenchido pelo sistema
 Descrição - descrição sobre o plano de contas sendo cadastrado
