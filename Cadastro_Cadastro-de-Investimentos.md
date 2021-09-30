@@ -40,5 +40,24 @@ imprimir - nao funciona
 desfazer
 salvar
 sair
- -- Aba Parcelas -- 
 
+ -- Aba Parcelas -- 
+Facilitador de lancamento de parcelas. Depois de lancadas as parcelas (atraves do botaos incluir), eh possivel editar cada parcela individualmente (botao editar)
+So eh possivel incluir parcelas se for consorcio
+
+Botao Incluir -> Abre a janela "Investimento - Lancamento de Parcelas"
+
+  ** Janela Investimento - Lancamento de Parcela **
+Codigo\numero-data\data Credito\Valor Total\Juros/Encargos\Valor\Parcelas\Credor\Tipo\Empresa\Conta -> Informacoes
+
+Numero de Parcelas - Quantidade de parcelas que o investimento vai ser pago
+Periocidade Mes(es) - Numero de meses entre as parcelas (habilitado se numero de parcelas for maior que 1)
+Data 1 pagamento - data do primeiro pagamento
+Vr Juros/Encargos - Valor dos juros/encargos
+Vr Capital (Parcelas) - 
+Vr Parcela - 
+Valor Total Pago - 
+
+
+
+Multiplas Contas - Abre Janela para inserir multiplas contas de banco que vao receber -> Abre Janela Multiplas Contas.
