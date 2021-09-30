@@ -21,5 +21,19 @@ Lucro - Ver direito o que é
 Produção - se é fabricado na empresa marcar a check box
 
 botoes:
+Localizar - por nome, código do produto, ou id (item)
+Alterar -
+Incluir
+Anterior
+Proximo
+Excluir
+Listar
+Imprimir -
+Desfazer
+salvar
+Sair
 
 -- Aba Entrada -- 
+Parece nao funcional
+ -- Aba Saida -- 
+parece nao funcional
