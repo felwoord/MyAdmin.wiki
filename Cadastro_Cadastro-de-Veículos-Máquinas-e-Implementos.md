@@ -65,6 +65,9 @@ Nessa aba sao exibidos os valores dos custos que o VMI selecionado teve, no peri
 
  -- Aba Pesquisas --
 Aba para pesquisa de gasto.
+
 Classe - Tipo do gasto a ser pesquisado
 Sub Classe - sub classe do tipo do gasto a ser pesquisado
-Periodo a ser pesquisado
+Periodo a ser pesquisado 
+
+Botao Localiar - Realiza busca com os parametros selecionados
