@@ -60,3 +60,11 @@ Nessa aba sao listada as orders dos servicos realizados pelo VMI selecinado.
 Eh possivel dar um duplo click em cima da ordem mostrar os detalhes da ordem.
 Eh possivel filtrar as ordens por Periodo e/ou por status (aberta/fechada), selecionando as informacoes desejadas e clicando no botao Localizar. 
 
+ -- Aba Custo/Hora -- 
+Nessa aba sao exibidos os valores dos custos que o VMI selecionado teve, no periodo selecionado. Alem disso, tambem eh exibido a hora/km de trabalho (dependendo de qual for seu driver), quantidade de combustivel usado e o seu rendimento
+
+ -- Aba Pesquisas --
+Aba para pesquisa de gasto.
+Classe - Tipo do gasto a ser pesquisado
+Sub Classe - sub classe do tipo do gasto a ser pesquisado
+Periodo a ser pesquisado
