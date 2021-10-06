@@ -24,6 +24,19 @@ Setor -
 Data - 
 Numero - 
 
+Botoes:
+localizar - busca pelo ID
+alterar - 
+incluir
+anterior
+proximo
+excluir
+listar
+imprimir - nao funciona
+desfazer
+salvar
+sair
+
 
   -- Aba Dados Financeiros -- 
 Numero - numero do documento 
@@ -48,6 +61,10 @@ Tab. Fibe - Valor na tabela FIPE
 Valor Seguro - 
 Data Vencimento - 
 Carreta - 
+
+
+botoes:
+alterar - altera as informacoes de dados financeiro do VMI selecionado
 
  -- Aba Ordens -- 
 Nessa aba sao listada as orders lancadas para o VMI selecinado. (Servicos/Pecas que foram realizados no VMI).
