@@ -65,6 +65,9 @@ Carreta -
 
 botoes:
 alterar - altera as informacoes de dados financeiro do VMI selecionado
+desfazer
+salvar
+sair
 
  -- Aba Ordens -- 
 Nessa aba sao listada as orders lancadas para o VMI selecinado. (Servicos/Pecas que foram realizados no VMI).
